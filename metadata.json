@@ -1,0 +1,7 @@
+{
+  "name": "Neon Finger Snake",
+  "description": "A hand-controlled snake game using MediaPipe and React.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
